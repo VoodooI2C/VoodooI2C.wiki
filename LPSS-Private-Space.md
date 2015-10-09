@@ -24,3 +24,5 @@ The following is the list of general private space registers:
 ```
 #define LPSS_TX_INT_MASK		BIT(1)
 ``` 
+
+More information can be found in this datasheet: http://www.intel.com/content/dam/www/public/us/en/documents/datasheets/4th-gen-core-family-mobile-i-o-datasheet.pdf
