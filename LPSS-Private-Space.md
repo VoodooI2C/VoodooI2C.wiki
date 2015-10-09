@@ -17,6 +17,8 @@ The following is the list of general private space registers:
 
 * 0x00 - Clock Gate
   * This bit needs to be set to 1 on initialisation in order for the host controller to communicate with slave devices
+* 0x04 - Rests
+
 * 0x20 - Transaction Interrupt Mask
   * The LPSS UART device has an extra transaction complete interrupt. This register used to mask the interrupts to prevent an interrupt flood. Its value should be set to
 ```
