@@ -2,7 +2,7 @@ As well as having registers related to its own functionality, each LPSS device e
 
 * LPT - 0x800 (TODO: what is LPT?)
 * I2C
-  Lynxpoint - 0x800
+  * Lynxpoint - 0x800
 * * Baytrail - 0x800
 * UART
 * * Lynxpoint - 0x800
