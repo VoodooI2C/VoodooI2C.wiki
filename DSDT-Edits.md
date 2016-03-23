@@ -4,7 +4,7 @@ In order to run VoodooI2C, it may be the case that you have to edit your DSDT. T
 
 ### Disable I2C Devices
 
-Sometimes, VoodooI2C does not like it when two devices are on the same I2C controller (such as a touchscreen an accelerometer). If your BIOS does not support switching these devices off individually, you can manually switch them off from the BIOS. First identify the ID of the device you want to switch off. You can do this from IORegExplorer by switching the view to IOACPIPlane in the top left. This will give you a parent-child view of the system's devices. Scroll down until you find the offending I2C controller. You will see its children. Choose the device you want to disable, on the right you will see a model name, for example `SYNA7500`, next to the label 'name'. Search this name in your DSDT until you get something that looks like this:
+Sometimes, VoodooI2C does not like it when two devices are on the same I2C controller (such as a touchscreen an accelerometer). If your BIOS does not support switching these devices off individually, you can manually switch them off from the DSDT. First identify the ID of the device you want to switch off. You can do this from IORegExplorer by switching the view to IOACPIPlane in the top left. This will give you a parent-child view of the system's devices. Scroll down until you find the offending I2C controller. You will see its children. Choose the device you want to disable, on the right you will see a model name, for example `SYNA7500`, next to the label 'name'. Search this name in your DSDT until you get something that looks like this:
 
 ```
             Device (TPL0)
