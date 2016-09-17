@@ -7,7 +7,7 @@ VoodooI2C will most of the time require DSDT patches in order to function. To de
 3. In the name column write `VoodooI2C` and put `http://raw.github.com/alexandred/VoodooI2C-Patches/master` as the URL.
 4. Now close the preferences window and click the patch tab.
 5. On the left-hand column, you should see a VoodooI2C folder. Inside will be various patches tagged Has/Broad. 
-6. Select the Windows version that corresponds to the one that was installed on your device when you bought it. If you do not know which version came with your device, find the Windows product key underneath - you should find your version written there. If your device did not come preinstalled with Windows, you will need to test each patch one after the other (in this case, I would recommend starting with Windows).
+6. Select the Windows version that corresponds to the one that was installed on your device when you bought it. If you do not know which version came with your device, find the Windows product key underneath - you should find your version written there. If your device did not come preinstalled with Windows, you will need to test each patch one after the other (in this case, I would recommend starting with Windows 7).
 7. Patch your DSDT and save it in the correct location for your bootloader.
 8. Restart the system and confirm that you have `I2C0` or `I2C1` in IORegExplorer.
 
