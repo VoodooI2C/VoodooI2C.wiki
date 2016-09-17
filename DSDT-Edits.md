@@ -1,10 +1,19 @@
-### I2C controllers not appearing in IOReg
+### Haswell/Broadwell
 
-In order to run VoodooI2C, it may be the case that you have to edit your DSDT. This is normally solved by applying the OS Check Fix (Windows 8) that can be found in RehabMan's laptop patch repo. To confirm that this DSDT patch has worked, open up IORegExplorer and search for `I2C0` or `I2C1`. You should find them in the list on the left. If not, visit the [Gitter Chat](http://www.gitter.im/alexandred/VoodooI2C) and provide @alexandred with a copy of you IOReg from IORegExplorer v2.1 - this can be found here: http://www.tonymacx86.com/audio/58368-guide-how-make-copy-ioreg.html .
+VoodooI2C will most of the time require DSDT patches in order to function. To determine whether or not you need these patches, open up IORegExplorer and search for `I2C0` or `I2C1`. If you have results then VoodooI2C should work out of the box. If not then you will need to follow these instructions:
 
-### Disable I2C Devices
+1. Open MaciASL and navigate to the preferences.
+2. In the preferences, open up the Sources tab and click the plus button.
+3. In the name column write `VoodooI2C` and put `http://raw.github.com/alexandred/VoodooI2C-Patches/master` as the URL.
+4. Now close the preferences window and click the patch tab.
+5. On the left-hand column, you should see a VoodooI2C folder. Inside will be various patches tagged Has/Broad. 
+6. Select the Windows version that corresponds to the one that was installed on your device when you bought it. If you do not know which version came with your device, find the Windows product key underneath - you should find your version written there. If your device did not come preinstalled with Windows, you will need to test each patch one after the other (in this case, I would recommend starting with Windows).
+7. Patch your DSDT and save it in the correct location for your bootloader.
+8. Restart the system and confirm that you have `I2C0` or `I2C1` in IORegExplorer.
 
-Sometimes, VoodooI2C does not like it when two devices are on the same I2C controller (such as a touchscreen an accelerometer). If your BIOS does not support switching these devices off individually, you can manually switch them off from the DSDT. First identify the ID of the device you want to switch off. You can do this from IORegExplorer by switching the view to IOACPIPlane in the top left. This will give you a parent-child view of the system's devices. Scroll down until you find the offending I2C controller. You will see its children. Choose the device you want to disable, on the right you will see a model name, for example `SYNA7500`, next to the label 'name'. Search this name in your DSDT until you get something that looks like this:
+### Disabling I2C Devices
+
+Sometimes, VoodooI2C does not like it when two devices are on the same I2C controller (such as a touchscreen and accelerometer). If your BIOS does not support switching these devices off individually, you can manually switch them off from the DSDT. First identify the ID of the device you want to switch off. You can do this from IORegExplorer by switching the view to IOACPIPlane in the top left. This will give you a parent-child view of the system's devices. Scroll down until you find the offending I2C controller. You will see its children. Choose the device you want to disable, on the right you will see a model name, for example `SYNA7500`, next to the label 'name'. Search this name in your DSDT until you get something that looks like this:
 
 ```
             Device (TPL0)
