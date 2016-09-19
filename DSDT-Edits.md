@@ -1,15 +1,29 @@
-### Haswell/Broadwell
+### Patch Repo
 
-VoodooI2C will most of the time require DSDT patches in order to function. To determine whether or not you need these patches, open up IORegExplorer and search for `I2C0` or `I2C1`. If you have results then VoodooI2C should work out of the box. If not then you will need to follow these instructions:
+You must first be familiar with editing your DSDT. Follow these instructions to add the VoodooI2C patch repo:
 
 1. Open MaciASL and navigate to the preferences.
 2. In the preferences, open up the Sources tab and click the plus button.
 3. In the name column write `VoodooI2C` and put `http://raw.github.com/alexandred/VoodooI2C-Patches/master` as the URL.
-4. Now close the preferences window and click the patch tab.
+4. Close the preferences window.
+
+### Haswell/Broadwell
+
+VoodooI2C will most of the time require DSDT patches in order to function. To determine whether or not you need these patches, open up IORegExplorer and search for `I2C0` or `I2C1`. If you have results then VoodooI2C should work out of the box. If not then you will need to follow these instructions:
+
+
+4. Open MaciASL and click the patch tab.
 5. On the left-hand column, you should see a VoodooI2C folder. Inside will be various patches tagged Has/Broad. 
 6. Select the Windows version that corresponds to the one that was installed on your device when you bought it. If you do not know which version came with your device, find the Windows product key underneath - you should find your version written there. If your device did not come preinstalled with Windows, you will need to test each patch one after the other (in this case, I would recommend starting with Windows 7).
 7. Patch your DSDT and save it in the correct location for your bootloader.
 8. Restart the system and confirm that you have `I2C0` or `I2C1` in IORegExplorer.
+
+### Skylake
+
+Most of the time, the I2C controller will need patching in the DSDT. Sometimes the I2C slave device will also need patching.
+
+1. You must first identify the PCI ID of the parent I2C controller(s) of your input device. This can be done in Windows using Device Manager, Linux using lspci or OS X using IORegExplorer. 
+2. WIP
 
 ### Disabling I2C Devices
 
