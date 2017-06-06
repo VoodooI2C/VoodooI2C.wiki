@@ -10,4 +10,5 @@
 |  ASUS GL552VW  |  Skylake |  ELAN1000 | Elan Touchpad  | N/A  |
 | Asus ZenBook Pro UX501VW  | Skylake  | ELAN1000  | Elan Touchpad  | Windows 8/10 Patch might be needed. Try without first (If you already have it, it's OK)  |
 | ASUS ZenBook UX305CA  | Skylake  | ELAN1000  | Elan Touchpad  | N/A  |
+| Asus Zenbook UX305UA  | Skylake  | ELAN0100  | Elan Touchpad  | INT3443 + Windows 10 DSDT patches  |
 | ASUS X456UR  | Skylake  | ELAN1000  | Elan Touchpad  | Use INT3442 & INT3443 DSDT patches  |
