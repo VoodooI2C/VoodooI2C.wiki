@@ -1,7 +1,7 @@
 | Device Model  | Generation  | I2C Input Device Model  |  Interface | Special Instructions |
 |---|---|---|---|---|
 |  Dell Venue 11 Pro | Haswell  | SYNA7500  |  i2c-hid | Must be on latest BIOS. Windows 7 DSDT Patch required.  |
-| Acer C720 Chromebook | Haswell  | CYAP0000<br/>ATML0000  | Cypress Touchpad/Atmel Touch Screen  | Must flash custom coreboot + Tianocore UEFI Firmware.  |
+| Acer C720 Chromebook | Haswell  | CYAP0000<br/>ELAN0000<br/>ATML0000  | Cypress/Elan Touchpad<br>Atmel Touch Screen  | Must flash custom coreboot + Tianocore UEFI Firmware.  |
 | Acer C740 Chromebook | Broadwell  | ELAN0000  | Elan Touchpad  | Must flash custom coreboot + Tianocore UEFI Firmware.  |
 | Acer CB5-571/C910 Chromebook | Broadwell  | ELAN0000  | Elan Touchpad  | Must flash custom coreboot + Tianocore UEFI Firmware.  |
 | Toshiba Chromebook 2 [2015] | Broadwell  | ELAN0000  | Elan Touchpad  | Must flash custom coreboot + Tianocore UEFI Firmware.  |
