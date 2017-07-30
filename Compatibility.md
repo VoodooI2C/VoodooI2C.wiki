@@ -12,6 +12,6 @@
 | ASUS ZenBook UX305CA  | Skylake  | ELAN1000  | Elan Touchpad  | N/A  |
 | Asus Zenbook UX305UA  | Skylake  | ELAN0100  | Elan Touchpad  | INT3443 + Windows 10 DSDT patches  |
 | ASUS X456UR  | Skylake  | ELAN1000  | Elan Touchpad  | Use INT3442 & INT3443 DSDT patches  |
+| Lenovo Yoga 720 (15") | Kaby Lake | ELAN0651 | Precision Touchpad | Windows 10 DSDT Patch |
 
-
-The following trackpads have basic multitouch: CYAP0000, ELAN0000, ELAN0100, ELAN0600, ELAN1000.
+The following trackpads have basic multitouch: CYAP0000, ELAN0000, ELAN0100, ELAN0600, ELAN1000, SYNA0000, ELAN0651.
