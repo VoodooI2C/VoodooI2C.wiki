@@ -1,4 +1,6 @@
 _**This page is outdated and is no longer correct. It is left here for posterity and reference for VoodooI2C versions earlier than v2**_
+
+
 | Device Model  | Generation  | I2C Input Device Model  |  Interface | Special Instructions |
 |---|---|---|---|---|
 |  Dell Venue 11 Pro | Haswell  | SYNA7500  |  i2c-hid | Must be on latest BIOS. Windows 7 DSDT Patch required.  |
